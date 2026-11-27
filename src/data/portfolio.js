@@ -1,0 +1,150 @@
+export const portfolio = {
+  name: "Justine Ariate",
+  firstName: "Justine",
+  lastName: "Ariate",
+  // Replace with your own photo (local file in /public or any URL)
+  portrait: "my_image.jpg",
+  university: "ACTS Computer College",
+  degree: "Information Technology",
+  // Contact details shown in the footer. Replace these with your real ones.
+  contact: {
+    email: "justineariate20@gmail.com",
+    phone: "+63 938 914 1855",
+    location: "Philippines",
+    socials: [
+      {
+        label: "GitHub",
+        icon: "github",
+        href: "https://github.com/justineariate",
+      },
+      {
+        label: "LinkedIn",
+        icon: "linkedin",
+        href: "https://www.linkedin.com/in/justine-ariate-23024b324/",
+      },
+      {
+        label: "Facebook",
+        icon: "facebook",
+        href: "https://www.facebook.com/letjustine/",
+      },
+      {
+        label: "WhatsApp",
+        icon: "whatsapp",
+        href: "https://wa.me/639389141855",
+      },
+    ],
+  },
+  // Edit these entries to match your real academic background
+  education: [
+    {
+      school: "ACTS Computer College",
+      degree: "BS in Information Technology",
+      period: "2023 — Present",
+      status: "Current",
+      description:
+        "Focused on web system development, mobile application development, and building practical software solutions. Continuously developing personal side projects while exploring and mastering AI automation to create smarter, more efficient digital solutions.",
+      highlights: ["Web Development", "Mobile App Development", "AI Automation"],
+    },
+    {
+      school: "Senior High School",
+      degree: "ICT - Information and Communications Technology",
+      period: "2021 — 2023",
+      status: "Graduated",
+      description:
+        "Studied about the computer, systems, and networking while developing technical skills through hands-on activities and school projects.",
+      highlights: ["Networking", "Computer Systems Support"],
+    },
+    {
+      school: "Junior High School",
+      period: "2017 — 2021",
+      status: "Graduated",
+      description:
+        "First exposure to computers and networking — where the curiosity for building things started.",
+      highlights: ["Basic Troubleshooting"],
+    },
+  ],
+  stats: [
+    { label: "Years studying", value: 4, suffix: "+" },
+    { label: "Projects shipped", value: 1 },
+    { label: "Current year level", value: 3, suffix: "rd" },
+  ],
+  techStack: {
+    marquee: [
+      { name: "JavaScript", logo: "/tech/javascript.svg" },
+      { name: "Java", logo: "/tech/java.svg" },
+      { name: "HTML", logo: "/tech/html5.svg" },
+      { name: "CSS", logo: "/tech/css.svg" },
+      { name: "PHP", logo: "/tech/php.svg" },
+      { name: "Dart", logo: "/tech/dart.svg" },
+      { name: "Node.js", logo: "/tech/nodedotjs.svg" },
+      { name: "React.js", logo: "/tech/react.svg" },
+      { name: "Tailwind CSS", logo: "/tech/tailwindcss.svg" },
+      { name: "Vite", logo: "/tech/vite.svg" },
+      { name: "Flutter", logo: "/tech/flutter.svg" },
+      { name: "Git", logo: "/tech/git.svg" },
+      { name: "GitHub", logo: "/tech/github.svg", darkInvert: true },
+      { name: "Vercel", logo: "/tech/vercel.svg", darkInvert: true },
+      { name: "Netlify", logo: "/tech/netlify.svg" },
+      { name: "InfinityFree", logo: "/tech/infinityfree.svg" },
+      { name: "Cloudflare", logo: "/tech/cloudflare.svg" },
+      { name: "Google Analytics", logo: "/tech/googleanalytics.svg" },
+      { name: "MySQL", logo: "/tech/mysql.svg" },
+      { name: "Oracle", logo: "/tech/oracle.svg" },
+      { name: "Firebase", logo: "/tech/firebase.svg" },
+      { name: "MongoDB", logo: "/tech/mongodb.svg" },
+      { name: "Supabase", logo: "/tech/supabase.svg" },
+    ],
+    icons: {
+      JavaScript: { logo: "/tech/javascript.svg" },
+      Java: { logo: "/tech/java.svg" },
+      HTML: { logo: "/tech/html5.svg" },
+      CSS: { logo: "/tech/css.svg" },
+      PHP: { logo: "/tech/php.svg" },
+      Dart: { logo: "/tech/dart.svg" },
+      "Node.js": { logo: "/tech/nodedotjs.svg" },
+      "React.js": { logo: "/tech/react.svg" },
+      "Tailwind CSS": { logo: "/tech/tailwindcss.svg" },
+      Vite: { logo: "/tech/vite.svg" },
+      Flutter: { logo: "/tech/flutter.svg" },
+      Git: { logo: "/tech/git.svg" },
+      GitHub: { logo: "/tech/github.svg", darkInvert: true },
+      Vercel: { logo: "/tech/vercel.svg", darkInvert: true },
+      Netlify: { logo: "/tech/netlify.svg" },
+      InfinityFree: { logo: "/tech/infinityfree.svg" },
+      Cloudflare: { logo: "/tech/cloudflare.svg" },
+      "Google Analytics": { logo: "/tech/googleanalytics.svg" },
+      MySQL: { logo: "/tech/mysql.svg" },
+      Oracle: { logo: "/tech/oracle.svg" },
+      Firebase: { logo: "/tech/firebase.svg" },
+      MongoDB: { logo: "/tech/mongodb.svg" },
+      Supabase: { logo: "/tech/supabase.svg" },
+    },
+    groups: [
+      {
+        title: "Languages",
+        items: ["JavaScript", "Java", "HTML", "CSS", "PHP", "Dart"],
+      },
+      {
+        title: "Frameworks & Libraries",
+        items: ["Node.js", "React.js", "Tailwind CSS", "Vite", "Flutter"],
+      },
+      {
+        title: "Developer Tools & Platforms",
+        items: [
+          "Git",
+          "GitHub",
+          "Vercel",
+          "Netlify",
+          "InfinityFree",
+          "Cloudflare",
+          "Google Analytics",
+        ],
+      },
+      {
+        title: "Database",
+        items: ["MySQL", "Oracle", "Firebase", "MongoDB", "Supabase"],
+      },
+    ],
+  },
+};
+
