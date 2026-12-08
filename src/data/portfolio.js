@@ -65,7 +65,7 @@ export const portfolio = {
   ],
   stats: [
     { label: "Years studying", value: 4, suffix: "+" },
-    { label: "Projects shipped", value: 1 },
+    { label: "Projects shipped", value: 3 },
     { label: "Current year level", value: 3, suffix: "rd" },
   ],
   techStack: {

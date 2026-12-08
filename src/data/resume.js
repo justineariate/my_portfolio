@@ -50,6 +50,28 @@ export const resume = {
         "Connected Firebase services with Google Gemini, Places, and Maps APIs.",
       ],
     },
+    {
+      name: "Lowland Attendance System",
+      subtitle: "Web-based attendance tracking and reporting system",
+      period: "2025",
+      stack: "PHP · MySQL · JavaScript · HTML · CSS",
+      bullets: [
+        "Built time-in/time-out tracking with automatically captured timestamps.",
+        "Added a live attendance dashboard with late and absence detection.",
+        "Generated exportable daily and monthly attendance reports.",
+      ],
+    },
+    {
+      name: "Living by Faith Community Church",
+      subtitle: "Responsive Living by Faith Community Church website with announcements and schedules",
+      period: "2026",
+      stack: "React.js · Vite · Tailwind CSS · PHP · MySQL · JavaScript · HTML",
+      bullets: [
+        "Designed a responsive, welcoming site covering services, ministries, and events.",
+        "Built announcement and schedule sections backed by a MySQL database.",
+        "Focused on mobile-first layout, clear navigation, and accessible contrast.",
+      ],
+    },
   ],
   skills: [
     {
